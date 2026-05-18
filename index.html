@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عرض سعر لإنشاء موقع إلكتروني احترافي - شركة شراع</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cairo -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons for high-fidelity assets -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: radial-gradient(circle at top, #063d47 0%, #031e26 40%, #010d12 100%);
+            color: #e2e8f0;
+            overflow-x: hidden;
+        }
+
+        /* Turquoise and Sea Blue Gradient Utilities */
+        .sea-turquoise-gradient {
+            background: linear-gradient(135deg, #00f2fe 0%, #0072ff 100%);
+        }
+        
+        .sea-turquoise-text {
+            background: linear-gradient(135deg, #00f2fe 0%, #05c1e6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .glass-panel {
+            background: rgba(4, 32, 41, 0.45);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(0, 242, 254, 0.15);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+
+        .glass-panel:hover {
+            border-color: rgba(0, 242, 254, 0.4);
+            box-shadow: 0 8px 32px 0 rgba(0, 242, 254, 0.15);
+        }
+
+        /* Keyframe Animations for High Motion */
+        @keyframes floatLogo {
+            0%, 100% {
+                transform: translateY(0) scale(1);
+                filter: drop-shadow(0 0 10px rgba(0, 242, 254, 0.4));
+            }
+            50% {
+                transform: translateY(-8px) scale(1.03);
+                filter: drop-shadow(0 0 25px rgba(0, 242, 254, 0.8));
+            }
+        }
+
+        @keyframes waterMarkGlow {
+            0%, 100% {
+                transform: translateY(0) rotate(0deg);
+                box-shadow: 0 0 15px rgba(0, 242, 254, 0.5), inset 0 0 8px rgba(0, 242, 254, 0.3);
+            }
+            50% {
+                transform: translateY(-6px) rotate(3deg);
+                box-shadow: 0 0 30px rgba(0, 242, 254, 0.9), inset 0 0 15px rgba(0, 242, 254, 0.6);
+            }
+        }
+
+        @keyframes pulseGlow {
+            0%, 100% {
+                transform: scale(1);
+                opacity: 0.9;
+            }
+            50% {
+                transform: scale(1.05);
+                opacity: 1;
+                filter: brightness(1.2);
+            }
+        }
+
+        @keyframes subtleSlide {
+            0% { transform: translateY(20px); opacity: 0; }
+            100% { transform: translateY(0); opacity: 1; }
+        }
+
+        /* CSS Classes for Animation */
+        .animate-float-logo {
+            animation: floatLogo 4s ease-in-out infinite;
+        }
+
+        .animate-watermark {
+            animation: waterMarkGlow 3.5s ease-in-out infinite;
+        }
+
+        .animate-pulse-glow {
+            animation: pulseGlow 2s infinite alternate;
+        }
+
+        .animate-slide-up {
+            animation: subtleSlide 0.8s ease-out forwards;
+        }
+
+        /* Custom scrollbar to match sea-turquoise theme */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #010d12;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(#00f2fe, #0072ff);
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="min-h-screen relative selection:bg-[#00f2fe] selection:text-[#010d12]">
+
+    <!-- Floating Watermark Widget (Strictly opens shera3agency.com on click) -->
+    <a href="https://shera3agency.com/" target="_blank" rel="noopener noreferrer" 
+       class="fixed bottom-6 right-6 z-50 flex flex-col items-center justify-center p-2 rounded-xl glass-panel animate-watermark transition-all duration-300 group hover:scale-110 cursor-pointer" 
+       title="زيارة موقع وكالة شراع">
+        <div class="relative w-12 h-12 overflow-hidden rounded-lg mb-1 border border-[#00f2fe]/40">
+            <img src="https://i.ibb.co/CKvQG1F0/file.jpg" 
+                 alt="Sheraa Logo Watermark" 
+                 class="w-full h-full object-cover"
+                 onerror="this.src='https://placehold.co/150x150/095256/00f2fe?text=Sheraa'">
+        </div>
+        <span class="text-[9px] font-bold text-[#00f2fe] tracking-widest uppercase group-hover:text-white transition-colors duration-200">SHERA3</span>
+        <div class="absolute -top-1 -left-1 w-3 h-3 bg-red-500 rounded-full animate-ping"></div>
+        <div class="absolute -top-1 -left-1 w-3 h-3 bg-red-500 rounded-full"></div>
+    </a>
+
+    <!-- Header/Cover Section -->
+    <header class="relative overflow-hidden py-16 px-4 md:px-8 border-b border-cyan-900/40">
+        <!-- Ambient Background Lights (Sea Blue & Turquoise merger) -->
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] md:w-[600px] h-[300px] bg-cyan-500/10 blur-[120px] rounded-full pointer-events-none"></div>
+        <div class="absolute top-10 right-10 w-[150px] h-[150px] bg-blue-500/15 blur-[80px] rounded-full pointer-events-none"></div>
+
+        <div class="max-w-6xl mx-auto flex flex-col items-center text-center relative z-10 animate-slide-up">
+            <!-- Animated Square Logo (Top of Cover) -->
+            <div class="w-32 h-32 md:w-40 md:h-40 p-2 rounded-2xl glass-panel animate-float-logo mb-8 overflow-hidden flex items-center justify-center relative group">
+                <div class="absolute inset-0 bg-gradient-to-tr from-[#00f2fe]/20 to-[#0072ff]/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <img src="https://i.ibb.co/CKvQG1F0/file.jpg" 
+                     alt="Sheraa Agency Logo" 
+                     class="w-full h-full object-cover rounded-xl"
+                     onerror="this.src='https://placehold.co/150x150/095256/00f2fe?text=Sheraa'">
+            </div>
+
+            <!-- Header Content Exactly From User Input -->
+            <h1 class="text-4xl md:text-6xl font-black mb-4 tracking-tight leading-tight">
+                عرض سعر لإنشاء موقع إلكتروني احترافي
+            </h1>
+            <h2 class="text-2xl md:text-3xl font-extrabold mb-8 sea-turquoise-text drop-shadow-[0_0_15px_rgba(0,242,254,0.3)]">
+                مقدم من شركة شراع
+            </h2>
+            
+            <div class="max-w-3xl glass-panel rounded-2xl p-6 md:p-8 text-right border-r-8 border-[#00f2fe] mb-12">
+                <p class="text-base md:text-lg text-slate-300 leading-relaxed font-light">
+                    تحية طيبة وبعد،<br><br>
+                    يسعدنا في شركة شراع أن نقدم لكم عرض السعر الخاص بإنشاء موقع إلكتروني احترافي باستخدام نظام WordPress، بما يتناسب مع احتياجات نشاطكم التجاري ويضمن لكم حضورًا رقميًا احترافيًا يعكس هوية العلامة التجارية بشكل مميز.
+                </p>
+            </div>
+
+            <!-- WhatsApp Action Button -->
+            <div class="w-full max-w-md">
+                <a href="https://api.whatsapp.com/send/?phone=966552809979&text&type=phone_number&app_absent=0" 
+                   target="_blank" 
+                   class="w-full px-8 py-4 rounded-xl font-bold text-slate-900 sea-turquoise-gradient hover:brightness-110 shadow-[0_4px_20px_rgba(0,242,254,0.4)] hover:shadow-[0_4px_30px_rgba(0,242,254,0.6)] transform hover:-translate-y-1 transition-all duration-300 text-center flex items-center justify-center gap-3 group animate-pulse-glow">
+                    <i class="fab fa-whatsapp text-2xl"></i>
+                    <span>تواصل معنا مباشرة عبر واتساب</span>
+                    <i class="fas fa-arrow-left group-hover:-translate-x-1 transition-transform duration-200"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-16 relative z-10">
+
+        <!-- Section Header -->
+        <div class="text-center mb-16">
+            <h3 class="text-3xl md:text-4xl font-extrabold text-white border-b-2 border-[#00f2fe]/20 pb-4 inline-block">
+                تفاصيل العمل والخدمات المقدمة:
+            </h3>
+        </div>
+
+        <!-- Core Services Grid (9 Sections exactly matching the input) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
+
+            <!-- Phase 1 -->
+            <div class="glass-panel rounded-2xl p-6 relative overflow-hidden group hover:border-[#00f2fe]/50 transition-all duration-300 transform hover:-translate-y-2">
+                <div class="absolute top-0 right-0 w-24 h-24 bg-[#00f2fe]/5 rounded-bl-full pointer-events-none transition-all duration-300 group-hover:bg-[#00f2fe]/10"></div>
+                <div class="w-12 h-12 rounded-xl sea-turquoise-gradient flex items-center justify-center text-slate-900 font-extrabold text-lg mb-6 shadow-[0_0_15px_rgba(0,242,254,0.4)]">
+                    01
+                </div>
+                <h4 class="text-xl font-bold text-white mb-4 group-hover:text-[#00f2fe] transition-colors duration-200">1. تحليل الاحتياجات وتجهيز الهيكل العام للموقع</h4>
+                <ul class="space-y-3 text-sm text-slate-300 text-right">
+                    <li class="flex items-start gap-2">
+                        <span class="text-[#00f2fe] mt-1"><i class="fas fa-chevron-left text-xs"></i></span>
+                        <span>دراسة طبيعة النشاط التجاري.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="text-[#00f2fe] mt-1"><i class="fas fa-chevron-left text-xs"></i></span>
+                        <span>تحديد الصفحات المطلوبة وهيكلة الموقع.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="text-[#00f2fe] mt-1"><i class="fas fa-chevron-left text-xs"></i></span>
+                        <span>تجهيز تصور مبدئي لتجربة المستخدم (User Experience).</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Phase 2 -->
+            <div class="glass-panel rounded-2xl p-6 relative overflow-hidden group hover:border-blue-500/50 transition-all duration-300 transform hover:-translate-y-2">
+                <div class="absolute top-0 right-0 w-24 h-24 bg-blue-500/5 rounded-bl-full pointer-events-none transition-all duration-300 group-hover:bg-blue-500/10"></div>
+                <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-cyan-400 to-blue-500 flex items-center justify-center text-slate-950 font-extrabold text-lg mb-6 shadow-[0_0_15px_rgba(0,114,255,0.4)]">
+                    02
+                </div>
+                <h4 class="text-xl font-bold text-white mb-4 group-hover:text-[#00f2fe] transition-colors duration-200">2. تصميم واجهات الموقع (UI/UX)</h4>
+                <ul class="space-y-3 text-sm text-slate-300 text-right">
+                    <li class="flex items-start gap-2">
+                        <span class="text-[#00f2fe] mt-1"><i class="fas fa-chevron-left text-xs"></i></span>
+                        <span>تصميم واجهات احترافية ومتجاوبة مع جميع الأجهزة.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="text-[#00f2fe] mt-1"><i class="fas fa-chevron-left text-xs"></i></span>
+                        <span>مراعاة الهوية البصرية الخاصة بالعميل.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="text-[#00f2fe] mt-1"><i class="fas fa-chevron-left text-xs"></i></span>
+                        <span>تحسين تجربة المستخدم وسهولة التصفح.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Phase 3 -->
+            <div class="glass-panel rounded-2xl p-6 relative overflow-hidden group hover:border-[#00f2fe]/50 transition-all duration-300 transform hover:-translate-y-2">
+                <div class="absolute top-0 right-0 w-24 h-24 bg-[#00f2fe]/5 rounded-bl-full pointer-events-none transition-all duration-300 group-hover:bg-[#00f2fe]/10"></div>
+                <div class="w-12 h-12 rounded-xl sea-turquoise-gradient flex items-center justify-center text-slate-900 font-extrabold text-lg mb-6 shadow-[0_0_15px_rgba(0,242,254,0.4)]">
+                    03
+                </div>
+                <h4 class="text-xl font-bold text-white mb-4 group-hover:text-[#00f2fe] transition-colors duration-200">3. برمجة وتطوير الموقع باستخدام WordPress</h4>
+                <ul class="space-y-3 text-sm text-slate-300 text-right">
+                    <li class="flex items-start gap-2">
+                        <span class="text-[#00f2fe] mt-1"><i class="fas fa-chevron-left text-xs"></i></span>
+                        <span>تثبيت وإعداد منصة WordPress.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="text-[#00f2fe] mt-1"><i class="fas fa-chevron-left text-xs"></i></span>
+                        <span>تطوير الصفحات وربطها بشكل احترافي.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="text-[#00f2fe] mt-1"><i class="fas fa-chevron-left text-xs"></i></span>
+                        <span>إعداد لوحة التحكم بطريقة سهلة الاستخدام.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Phase 4 -->
+            <div class="glass-panel rounded-2xl p-6 relative overflow-hidden group hover:border-blue-500/50 transition-all duration-300 transform hover:-translate-y-2">
+                <div class="absolute top-0 right-0 w-24 h-24 bg-blue-500/5 rounded-bl-full pointer-events-none transition-all duration-300 group-hover:bg-blue-500/10"></div>
+                <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-cyan-400 to-blue-500 flex items-center justify-center text-slate-950 font-extrabold text-lg mb-6 shadow-[0_0_15px_rgba(0,114,255,0.4)]">
+                    04
+                </div>
+                <h4 class="text-xl font-bold text-white mb-4 group-hover:text-[#00f2fe] transition-colors duration-200">4. إنشاء الصفحات الأساسية</h4>
+                <p class="text-xs text-[#00f2fe] mb-3">يشمل الموقع الصفحات الأساسية مثل:</p>
+                <ul class="grid grid-cols-2 gap-2 text-xs text-slate-300 text-right">
+                    <li class="flex items-center gap-1.5">
+                        <span class="text-[#00f2fe]"><i class="fas fa-check-circle"></i></span>
+                        <span>الصفحة الرئيسية.</span>
+                    </li>
+                    <li class="flex items-center gap-1.5">
+                        <span class="text-[#00f2fe]"><i class="fas fa-check-circle"></i></span>
+                        <span>من نحن.</span>
+                    </li>
+                    <li class="flex items-center gap-1.5">
+                        <span class="text-[#00f2fe]"><i class="fas fa-check-circle"></i></span>
+                        <span>الخدمات / المنتجات.</span>
+                    </li>
+                    <li class="flex items-center gap-1.5">
+                        <span class="text-[#00f2fe]"><i class="fas fa-check-circle"></i></span>
+                        <span>تواصل معنا.</span>
+                    </li>
+                    <li class="flex items-center gap-1.5 col-span-2">
+                        <span class="text-[#00f2fe]"><i class="fas fa-check-circle"></i></span>
+                        <span>المدونة (إن وجدت).</span>
+                    </li>
+                    <li class="flex items-center gap-1.5 col-span-2">
+                        <span class="text-[#00f2fe]"><i class="fas fa-check-circle"></i></span>
+                        <span>أي صفحات إضافية يتم الاتفاق عليها.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Phase 5 -->
+            <div class="glass-panel rounded-2xl p-6 relative overflow-hidden group hover:border-[#00f2fe]/50 transition-all duration-300 transform hover:-translate-y-2">
+                <div class="absolute top-0 right-0 w-24 h-24 bg-[#00f2fe]/5 rounded-bl-full pointer-events-none transition-all duration-300 group-hover:bg-[#00f2fe]/10"></div>
+                <div class="w-12 h-12 rounded-xl sea-turquoise-gradient flex items-center justify-center text-slate-900 font-extrabold text-lg mb-6 shadow-[0_0_15px_rgba(0,242,254,0.4)]">
+                    05
+                </div>
+                <h4 class="text-xl font-bold text-white mb-4 group-hover:text-[#00f2fe] transition-colors duration-200">5. ربط النماذج ووسائل التواصل</h4>
+                <ul class="space-y-3 text-sm text-slate-300 text-right">
+                    <li class="flex items-start gap-2">
+                        <span class="text-[#00f2fe] mt-1"><i class="fas fa-chevron-left text-xs"></i></span>
+                        <span>ربط نموذج التواصل.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="text-[#00f2fe] mt-1"><i class="fas fa-chevron-left text-xs"></i></span>
+                        <span>ربط الواتساب ووسائل التواصل الاجتماعي.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="text-[#00f2fe] mt-1"><i class="fas fa-chevron-left text-xs"></i></span>
+                        <span>إعداد البريد الإلكتروني الخاص بالنماذج.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Phase 6 -->
+            <div class="glass-panel rounded-2xl p-6 relative overflow-hidden group hover:border-blue-500/50 transition-all duration-300 transform hover:-translate-y-2">
+                <div class="absolute top-0 right-0 w-24 h-24 bg-blue-500/5 rounded-bl-full pointer-events-none transition-all duration-300 group-hover:bg-blue-500/10"></div>
+                <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-cyan-400 to-blue-500 flex items-center justify-center text-slate-950 font-extrabold text-lg mb-6 shadow-[0_0_15px_rgba(0,114,255,0.4)]">
+                    06
+                </div>
+                <h4 class="text-xl font-bold text-white mb-4 group-hover:text-[#00f2fe] transition-colors duration-200">6. تحسين الأداء والسرعة</h4>
+                <ul class="space-y-3 text-sm text-slate-300 text-right">
+                    <li class="flex items-start gap-2">
+                        <span class="text-[#00f2fe] mt-1"><i class="fas fa-chevron-left text-xs"></i></span>
+                        <span>تحسين سرعة تحميل الموقع.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="text-[#00f2fe] mt-1"><i class="fas fa-chevron-left text-xs"></i></span>
+                        <span>ضغط الصور وتحسين الأداء العام.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="text-[#00f2fe] mt-1"><i class="fas fa-chevron-left text-xs"></i></span>
+                        <span>إعدادات الحماية الأساسية للموقع.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Phase 7 -->
+            <div class="glass-panel rounded-2xl p-6 relative overflow-hidden group hover:border-[#00f2fe]/50 transition-all duration-300 transform hover:-translate-y-2">
+                <div class="absolute top-0 right-0 w-24 h-24 bg-[#00f2fe]/5 rounded-bl-full pointer-events-none transition-all duration-300 group-hover:bg-[#00f2fe]/10"></div>
+                <div class="w-12 h-12 rounded-xl sea-turquoise-gradient flex items-center justify-center text-slate-900 font-extrabold text-lg mb-6 shadow-[0_0_15px_rgba(0,242,254,0.4)]">
+                    07
+                </div>
+                <h4 class="text-xl font-bold text-white mb-4 group-hover:text-[#00f2fe] transition-colors duration-200">7. توافق الموقع مع جميع الأجهزة</h4>
+                <ul class="space-y-3 text-sm text-slate-300 text-right">
+                    <li class="flex items-start gap-2">
+                        <span class="text-[#00f2fe] mt-1"><i class="fas fa-chevron-left text-xs"></i></span>
+                        <span>توافق كامل مع الجوال والأجهزة اللوحية وأجهزة الكمبيوتر.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Phase 8 -->
+            <div class="glass-panel rounded-2xl p-6 relative overflow-hidden group hover:border-blue-500/50 transition-all duration-300 transform hover:-translate-y-2">
+                <div class="absolute top-0 right-0 w-24 h-24 bg-blue-500/5 rounded-bl-full pointer-events-none transition-all duration-300 group-hover:bg-blue-500/10"></div>
+                <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-cyan-400 to-blue-500 flex items-center justify-center text-slate-950 font-extrabold text-lg mb-6 shadow-[0_0_15px_rgba(0,114,255,0.4)]">
+                    08
+                </div>
+                <h4 class="text-xl font-bold text-white mb-4 group-hover:text-[#00f2fe] transition-colors duration-200">8. إعدادات السيو الأساسية (SEO)</h4>
+                <ul class="space-y-3 text-sm text-slate-300 text-right">
+                    <li class="flex items-start gap-2">
+                        <span class="text-[#00f2fe] mt-1"><i class="fas fa-chevron-left text-xs"></i></span>
+                        <span>ضبط العناوين والوصف التعريفي.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="text-[#00f2fe] mt-1"><i class="fas fa-chevron-left text-xs"></i></span>
+                        <span>تحسين بنية الصفحات لمحركات البحث.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="text-[#00f2fe] mt-1"><i class="fas fa-chevron-left text-xs"></i></span>
+                        <span>تهيئة الموقع للظهور بشكل أفضل على Google.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Phase 9 -->
+            <div class="glass-panel rounded-2xl p-6 relative overflow-hidden group hover:border-[#00f2fe]/50 transition-all duration-300 transform hover:-translate-y-2">
+                <div class="absolute top-0 right-0 w-24 h-24 bg-[#00f2fe]/5 rounded-bl-full pointer-events-none transition-all duration-300 group-hover:bg-[#00f2fe]/10"></div>
+                <div class="w-12 h-12 rounded-xl sea-turquoise-gradient flex items-center justify-center text-slate-900 font-extrabold text-lg mb-6 shadow-[0_0_15px_rgba(0,242,254,0.4)]">
+                    09
+                </div>
+                <h4 class="text-xl font-bold text-white mb-4 group-hover:text-[#00f2fe] transition-colors duration-200">9. الاختبار والتسليم النهائي</h4>
+                <ul class="space-y-3 text-sm text-slate-300 text-right">
+                    <li class="flex items-start gap-2">
+                        <span class="text-[#00f2fe] mt-1"><i class="fas fa-chevron-left text-xs"></i></span>
+                        <span>اختبار جميع الصفحات والروابط.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="text-[#00f2fe] mt-1"><i class="fas fa-chevron-left text-xs"></i></span>
+                        <span>التأكد من سلامة الأداء.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="text-[#00f2fe] mt-1"><i class="fas fa-chevron-left text-xs"></i></span>
+                        <span>تسليم الموقع جاهزًا للنشر والاستخدام.</span>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Duration & Pricing Sections -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+            
+            <!-- Duration Block -->
+            <div class="glass-panel p-8 rounded-2xl relative overflow-hidden border-t-4 border-t-blue-500 group hover:scale-[1.02] transition-transform duration-300">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="w-12 h-12 rounded-xl bg-blue-500/10 flex items-center justify-center border border-blue-500/20">
+                        <i class="fas fa-calendar-alt text-2xl text-blue-400"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white">مدة التنفيذ</h3>
+                </div>
+                <div class="p-6 rounded-xl bg-blue-500/5 border border-blue-500/20 text-right">
+                    <p class="text-base text-slate-200 leading-relaxed font-semibold">
+                        مدة التنفيذ المتوقعة: من 5 إلى 7 أيام عمل بعد استلام جميع البيانات المطلوبة.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Pricing Block -->
+            <div class="glass-panel p-8 rounded-2xl relative overflow-hidden border-t-4 border-t-[#00f2fe] group hover:scale-[1.02] transition-transform duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 rounded-xl bg-[#00f2fe]/10 flex items-center justify-center border border-[#00f2fe]/20">
+                            <i class="fas fa-tags text-2xl text-[#00f2fe] animate-pulse"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white">السعر الإجمالي</h3>
+                    </div>
+                    <div class="p-6 rounded-xl sea-turquoise-gradient text-slate-950 text-center shadow-[0_4px_20px_rgba(0,242,254,0.3)] mb-4">
+                        <span class="text-4xl font-black tracking-wider block drop-shadow-sm">1200 ريال سعودي فقط</span>
+                    </div>
+                </div>
+                <!-- Added note regarding hosting and domain -->
+                <div class="flex items-center gap-2 justify-center py-2.5 px-4 rounded-xl bg-cyan-950/60 border border-[#00f2fe]/20 text-cyan-300 text-xs font-semibold">
+                    <i class="fas fa-info-circle text-sm text-[#00f2fe]"></i>
+                    <span>ملحوظة: السعر غير شامل الهوست والدومين.</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Thank you statement exactly from user's input -->
+        <div class="glass-panel rounded-3xl p-8 text-center max-w-2xl mx-auto mb-16 relative overflow-hidden group">
+            <div class="absolute -right-16 -top-16 w-32 h-32 bg-[#00f2fe]/10 rounded-full blur-2xl"></div>
+            <p class="text-lg md:text-xl text-slate-300 font-medium mb-4">مع خالص الشكر والتقدير،</p>
+            <h4 class="text-2xl md:text-3xl font-black sea-turquoise-text mb-2">شركة شراع</h4>
+            <p class="text-slate-400 text-sm">للحلول الرقمية والتسويق الإلكتروني</p>
+        </div>
+
+    </main>
+
+    <!-- Footer / Last Page -->
+    <footer class="relative overflow-hidden border-t border-cyan-900/40 bg-[#010c10]">
+        <!-- Bottom Wave Background Decorative Shimmer -->
+        <div class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-[#00f2fe] via-blue-500 to-[#00f2fe] shadow-[0_-5px_20px_rgba(0,242,254,0.6)]"></div>
+
+        <div class="max-w-6xl mx-auto px-6 py-12 flex flex-col items-center text-center">
+            
+            <!-- Bottom Square Logo -->
+            <div class="w-20 h-20 p-1.5 rounded-xl glass-panel mb-6 overflow-hidden flex items-center justify-center hover:scale-110 transition-transform duration-300">
+                <img src="https://i.ibb.co/CKvQG1F0/file.jpg" 
+                     alt="Sheraa Logo Bottom" 
+                     class="w-full h-full object-cover rounded-lg"
+                     onerror="this.src='https://placehold.co/150x150/095256/00f2fe?text=Sheraa'">
+            </div>
+
+            <!-- Exact requested footer copyrights -->
+            <div class="text-slate-400 text-sm md:text-base font-medium flex flex-col md:flex-row gap-2 md:gap-4 justify-center items-center">
+                <span>جميع الحقوق محفوظة لدى <strong class="text-white hover:text-[#00f2fe] transition-colors duration-150">shera3 agency</strong></span>
+            </div>
+            
+            <div class="mt-4">
+                <a href="https://shera3agency.com/" target="_blank" rel="noopener noreferrer" class="text-xs text-slate-500 hover:text-[#00f2fe] transition-colors duration-150">الموقع الرسمي للشركة</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
